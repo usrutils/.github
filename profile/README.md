@@ -3,7 +3,6 @@
   <img alt="usrutils" src="usrutils-lockup-on-light.svg" width="360">
 </picture>
 
-Small, open source tools for admins.
 
 | Tool | What it does | Status |
 |---|---|---|
